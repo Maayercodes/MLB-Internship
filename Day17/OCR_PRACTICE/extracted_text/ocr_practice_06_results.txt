@@ -1,0 +1,12 @@
+
+===== ORIGINAL =====
+09: /5
+Tue; May 14
+
+===== GRAYSCALE =====
+89: {5
+Tue; May 14
+
+===== ENHANCED =====
+89: {5
+Tue; May 14

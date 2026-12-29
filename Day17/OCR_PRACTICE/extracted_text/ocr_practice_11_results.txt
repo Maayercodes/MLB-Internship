@@ -1,0 +1,21 @@
+
+===== ORIGINAL =====
+Shopping List:
+Milk
+Sugar
+Tea
+Bread
+
+===== GRAYSCALE =====
+Shopping List:
+Milk
+Sugar
+Tea
+Bread
+
+===== ENHANCED =====
+Shopping List:
+Milk
+Sugar
+Tea
+Bread

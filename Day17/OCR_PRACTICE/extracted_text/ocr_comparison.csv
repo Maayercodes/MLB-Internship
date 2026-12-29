@@ -1,0 +1,16 @@
+Image,Original Confidence,Grayscale Confidence,Enhanced Confidence
+ocr_practice_01.png,0.814,0.814,0.849
+ocr_practice_02.png,0.892,0.982,0.985
+ocr_practice_03.png,0.862,0.881,0.901
+ocr_practice_04.png,0.917,0.905,0.962
+ocr_practice_05.png,0.944,0.944,0.909
+ocr_practice_06.png,0.437,0.426,0.559
+ocr_practice_07.png,0.945,0.782,0.961
+ocr_practice_08.png,1.0,1.0,1.0
+ocr_practice_09.png,0.876,0.876,0.994
+ocr_practice_10.png,0.918,0.918,0.956
+ocr_practice_11.png,0.926,0.928,0.895
+ocr_practice_12.png,0.898,0.898,0.983
+ocr_practice_13.png,0.793,0.966,0.947
+ocr_practice_14.png,0.604,0.707,0.665
+ocr_practice_15.png,0.965,0.965,0.927

@@ -1,0 +1,21 @@
+
+===== ORIGINAL =====
+Wi-Fi
+Password:
+12345678
+Network:
+Home_5G
+
+===== GRAYSCALE =====
+Wi-Fi
+Password:
+12345678
+Network:
+Home_5G
+
+===== ENHANCED =====
+Wi-Fi
+Home_5G
+Network:
+Password:
+12345678
