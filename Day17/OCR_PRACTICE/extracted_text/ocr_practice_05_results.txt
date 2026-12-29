@@ -1,0 +1,12 @@
+
+===== ORIGINAL =====
+CAUTION
+WET FLOOR
+
+===== GRAYSCALE =====
+CAUTION
+WET FLOOR
+
+===== ENHANCED =====
+CAUTION
+WET FLOOR

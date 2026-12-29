@@ -1,0 +1,18 @@
+
+===== ORIGINAL =====
+Keep
+can do it
+You
+going,
+
+===== GRAYSCALE =====
+Keep
+can do it
+You
+going,
+
+===== ENHANCED =====
+Keep
+can doit
+You
+going,

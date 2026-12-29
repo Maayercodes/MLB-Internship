@@ -1,0 +1,36 @@
+
+===== ORIGINAL =====
+Store #1024
+Water
+S1.00
+Bread
+S1.50
+Eggs
+S2.00
+Total:
+S4.50
+Thank you!
+
+===== GRAYSCALE =====
+Store #1024
+Water
+S1.00
+Bread
+S1.50
+Eggs
+S2.00
+Total:
+S4.50
+Thank you!
+
+===== ENHANCED =====
+Store #1024
+Water
+S1.00
+Bread
+S1.50
+Eggs
+S2.00
+Total:
+S4.50
+Thank you!

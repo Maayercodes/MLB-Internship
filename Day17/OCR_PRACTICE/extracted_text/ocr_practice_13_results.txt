@@ -1,0 +1,9 @@
+
+===== ORIGINAL =====
+STOP 
+
+===== GRAYSCALE =====
+STOP
+
+===== ENHANCED =====
+STOP
